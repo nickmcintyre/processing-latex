@@ -1,4 +1,4 @@
-import latex.*;
+import io.mcintyre.latex.*;
 
 void setup() {
   size(640, 360);
